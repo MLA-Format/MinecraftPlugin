@@ -1,0 +1,1 @@
+rootProject.name = "pickcraft_paper_mod"

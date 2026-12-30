@@ -1,0 +1,4 @@
+name: Pickcraft
+version: '0.1.0'
+main: com.example.plugin.Plugin
+api-version: '26.3'

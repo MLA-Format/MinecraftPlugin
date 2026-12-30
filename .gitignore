@@ -1,0 +1,41 @@
+# Local Paper test server (worlds, logs, jars, configs)
+/paper/
+
+# Gradle
+.gradle/
+/build/
+
+# Compiled classes
+*.class
+
+# VS Code / VSCodium (the shared debug config is kept)
+.vscode/*
+!.vscode/launch.json
+
+# Eclipse / Java language server
+/bin/
+.classpath
+.project
+.settings/
+.factorypath
+
+# IntelliJ IDEA
+.idea/
+/out/
+*.iml
+*.ipr
+*.iws
+
+# Logs, JVM crash logs and heap dumps
+*.log
+*.hprof
+
+# Local secrets
+.env
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
+[Dd]esktop.ini
